@@ -1,0 +1,4 @@
+*.out
+*.swp
+
+day_1/input_files/*
