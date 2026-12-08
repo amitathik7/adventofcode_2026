@@ -1,4 +1,4 @@
 *.out
 *.swp
 
-day_1/input_files/*
+day_*/input_files/*
